@@ -1,0 +1,29 @@
+[
+  {
+    "file": "01_AI_Voice_Samples/Hindi/clinic_receptionist_hi_take01.mp3",
+    "scenario": "Clinic Receptionist",
+    "language": "Hindi",
+    "voice": "Monika Sogam - Premium Hindi Commercial (ElevenLabs source filename)",
+    "duration_seconds": 41.09,
+    "transcript": "03_Transcripts/Hindi/clinic_receptionist_hi_TRANSCRIPT_PENDING.txt",
+    "scenario_assignment": "Provisional mapping based on upload sequence; confirm by listening before final website labeling."
+  },
+  {
+    "file": "01_AI_Voice_Samples/Hindi/real_estate_qualifier_hi_take01.mp3",
+    "scenario": "Real Estate Qualifier",
+    "language": "Hindi",
+    "voice": "Monika Sogam - Premium Hindi Commercial (ElevenLabs source filename)",
+    "duration_seconds": 56.69,
+    "transcript": "03_Transcripts/Hindi/real_estate_qualifier_hi.txt",
+    "scenario_assignment": "Provisional mapping based on upload sequence; confirm by listening before final website labeling."
+  },
+  {
+    "file": "01_AI_Voice_Samples/Hindi/agency_inbound_desk_hi_take01.mp3",
+    "scenario": "Agency Inbound Desk",
+    "language": "Hindi",
+    "voice": "Monika Sogam - Premium Hindi Commercial (ElevenLabs source filename)",
+    "duration_seconds": 38.69,
+    "transcript": "03_Transcripts/Hindi/agency_inbound_desk_hi_TRANSCRIPT_PENDING.txt",
+    "scenario_assignment": "Provisional mapping based on upload sequence; confirm by listening before final website labeling."
+  }
+]

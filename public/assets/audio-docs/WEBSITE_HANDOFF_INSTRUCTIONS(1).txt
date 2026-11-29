@@ -1,0 +1,9 @@
+OPTICNODE OS — AUDIO HANDOFF INSTRUCTIONS
+
+1. Copy the complete `05_Voice_Demo` folder into the website's `public/assets/` directory (or your project's equivalent public static-assets directory).
+2. Keep the folder names and filenames unchanged unless you also update the website references.
+3. Use `voice_manifest.json` to populate the three voice-demo cards, but first confirm the provisional scenario assignments by listening.
+4. Use `ui_sound_manifest.json` to map UI sound files to interactions.
+5. Do not publish the two pending transcript files as captions. Transcribe the corresponding audio and replace them with verified text.
+6. Do not claim the audio samples demonstrate live calling, CRM, booking or telephony integrations. They are prerecorded demos.
+7. Confirm third-party licences before commercial use.

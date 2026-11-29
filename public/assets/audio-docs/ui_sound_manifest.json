@@ -1,0 +1,58 @@
+[
+  {
+    "file": "02_UI_Sound_Effects/Clicks/ui_click_short_01.mp3",
+    "source_filename": "freesound_community-ui-click-43196.mp3",
+    "duration_seconds": 0.55,
+    "suggested_role": "Short interface click; 0.55 sec",
+    "license_status": "Not verified — retain source and confirm licence/attribution requirements before commercial deployment."
+  },
+  {
+    "file": "02_UI_Sound_Effects/Transitions/ui_transition_digital_01.mp3",
+    "source_filename": "47313572-ui-sounds-pack-2-sound-3-358897.mp3",
+    "duration_seconds": 2.32,
+    "suggested_role": "Digital transition / interface accent; 2.32 sec",
+    "license_status": "Not verified — retain source and confirm licence/attribution requirements before commercial deployment."
+  },
+  {
+    "file": "02_UI_Sound_Effects/Clicks/ui_hover_ambient_01.mp3",
+    "source_filename": "musicholder-hover-button-287656.mp3",
+    "duration_seconds": 14.21,
+    "suggested_role": "Long hover/button source; 14.21 sec — review and trim before use",
+    "license_status": "Not verified — retain source and confirm licence/attribution requirements before commercial deployment."
+  },
+  {
+    "file": "02_UI_Sound_Effects/Transitions/ui_transition_digital_02.mp3",
+    "source_filename": "47313572-ui-sounds-pack-2-sound-2-358896.mp3",
+    "duration_seconds": 3.11,
+    "suggested_role": "Digital transition / interface accent; 3.11 sec",
+    "license_status": "Not verified — retain source and confirm licence/attribution requirements before commercial deployment."
+  },
+  {
+    "file": "02_UI_Sound_Effects/Notifications/ui_notification_chime_01.mp3",
+    "source_filename": "soundshelfstudio-deep-ui-chime-585839.mp3",
+    "duration_seconds": 2.14,
+    "suggested_role": "Deep UI chime; 2.14 sec",
+    "license_status": "Not verified — retain source and confirm licence/attribution requirements before commercial deployment."
+  },
+  {
+    "file": "02_UI_Sound_Effects/Transitions/ui_transition_digital_03.mp3",
+    "source_filename": "47313572-ui-sounds-pack-2-sound-1-358893.mp3",
+    "duration_seconds": 2.06,
+    "suggested_role": "Digital transition / interface accent; 2.06 sec",
+    "license_status": "Not verified — retain source and confirm licence/attribution requirements before commercial deployment."
+  },
+  {
+    "file": "02_UI_Sound_Effects/Clicks/ui_click_short_02.mp3",
+    "source_filename": "47313572-ui-sounds-pack-2-sound-5-358890.mp3",
+    "duration_seconds": 0.68,
+    "suggested_role": "Short UI sound; 0.68 sec",
+    "license_status": "Not verified — retain source and confirm licence/attribution requirements before commercial deployment."
+  },
+  {
+    "file": "02_UI_Sound_Effects/Clicks/ui_sci_fi_click_01.mp3",
+    "source_filename": "soundshelfstudio-sci-fi-ui-click-sound-596258 (1).mp3",
+    "duration_seconds": 1.39,
+    "suggested_role": "Sci-fi UI click; 1.39 sec",
+    "license_status": "Not verified — retain source and confirm licence/attribution requirements before commercial deployment."
+  }
+]

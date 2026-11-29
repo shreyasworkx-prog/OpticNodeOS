@@ -1,0 +1,239 @@
+================================================================================
+PROJECT: OPTICNODE OS (OR VORTANODE) — MODULAR AI AGENT PLATFORM
+DOCUMENT 1: COMPLETE WEBSITE STRUCTURE, COPY, PRICING & LEAD INTAKE WORKFLOW
+================================================================================
+
+1. CORE OBJECTIVE & USER FLOW
+--------------------------------------------------------------------------------
+- Primary Goal: Sell AI Voice Agents today (Starter to Enterprise) while positioning
+  the platform as an expandable Multi-Agent Operating System (Voice + WhatsApp,
+  SMS, Email, and Custom Workflow Agents).
+- Conversion Flow (No Direct Checkout):
+  1. Visitor explores the site, tests the live voice simulation, and reviews the
+     5 pricing packages (01. Starter to 05. Custom).
+  2. Clicking ANY package button ("Deploy Now", "Start Onboarding", or "Request
+     Custom Quote") does NOT open a payment gateway.
+  3. Instead, it opens a slide-over drawer or dedicated modal/page: "Configure Your
+     AI Deployment", pre-selected with their chosen tier, where they submit their
+     requirements + contact details.
+  4. Upon submission, the data is sent directly to your private, password-protected
+     Internal Admin Portal (separate URL/subdomain, e.g., admin.opticnodeos.com)
+     where you and your team review, filter, and manage incoming client builds.
+
+2. NAVIGATION BAR (STICKY TOP)
+--------------------------------------------------------------------------------
+- Left: Brand Logo Icon + Wordmark ("OPTICNODE OS")
+- Center Links:
+  - Live Demo (#demo)
+  - Agent Suite (#agents)
+  - Use Cases (#use-cases)
+  - Pricing (#pricing)
+- Right Actions:
+  - Live System Status Pill: "● VOICE_01 ONLINE"
+  - Primary CTA Button: "Deploy Agent" (scrolls to Pricing or opens Intake Form)
+
+3. SECTION-BY-SECTION PUBLIC WEBSITE ARCHITECTURE
+--------------------------------------------------------------------------------
+
+[SECTION 01: HERO SECTION]
+- Eyebrow Tag: "MODULAR AI WORKFORCE • VOICE-FIRST ARCHITECTURE"
+- Main Headline (H1):
+  "Never Miss a Lead. Deploy Autonomous AI Agents That Answer, Qualify, and Book 24/7."
+- Subheadline:
+  "Launch human-like AI Voice Agents in Hindi and English with sub-second latency—built on a unified operating system ready to scale into WhatsApp, email, and custom workflow automation."
+- Action Buttons:
+  - Primary: "Test Live Voice Demo" (jumps to interactive simulator)
+  - Secondary: "View Plans & Custom Builds" (jumps to pricing)
+- Trust Strip (Under Buttons):
+  - "Sub-800ms Latency" | "Hindi & English Native" | "24/7 Instant Booking" | "CRM & Sheets Ready"
+
+[SECTION 02: INTERACTIVE "LIVE AGENT SIMULATION" CONSOLE]
+- Purpose: Let visitors experience how the Voice Agent works AND see how future
+  agents plug into the same system.
+- Left Panel (Voice Agent Simulator):
+  - Scenario Selector Tabs:
+    1. "Clinic Receptionist" (Books dental/doctor consultation)
+    2. "Real Estate Qualifier" (Qualifies budget & schedules site visit)
+    3. "Agency Inbound Desk" (Filters leads & books discovery call)
+  - Interactive Audio Player / Simulated Call Trigger:
+    - Play/Stop simulated call with animated acoustic waveform.
+    - Live synchronized transcript showing Caller vs. AI Agent (in English/Hinglish).
+- Right Panel (Real-Time Agent Telemetry & Actions):
+  - Shows live backend execution as the call plays:
+    - [INTENT_PARSER]: "Appointment Request Detected"
+    - [CRM_SYNC]: "Lead Captured -> Name, Phone, Requirement"
+    - [SCHEDULER]: "Google Calendar Slot Locked -> Thursday, 3:00 PM"
+  - Modular Expansion Slots (Bottom of Console):
+    - Displays 4 agent slots side-by-side:
+      - Slot 01: AI Voice Agent [ACTIVE / LIVE]
+      - Slot 02: WhatsApp & SMS Follow-Up Agent [MODULE READY / COMING SOON]
+      - Slot 03: Support & Triage Agent [ROADMAP]
+      - Slot 04: Custom Workflow Ops Agent [ENTERPRISE]
+
+[SECTION 03: THE MODULAR AGENT SUITE ("START WITH VOICE, SCALE EVERYTHING")]
+- Headline: "One Operating System. Multiple Specialized Agents."
+- 4 Feature Cards:
+  1. 01. AI Voice Agent (LIVE NOW)
+     - Inbound reception, outbound follow-up campaigns, Hindi & English fluency,
+       natural interruption handling, call recording, and instant call transfer.
+  2. 02. AI Sales & Follow-Up Agent (EXPANDING SOON)
+     - Automatically sends WhatsApp summaries, payment links, or calendar invites
+       the second a phone call ends.
+  3. 03. AI Support & Triage Agent (ROADMAP)
+     - Resolves repetitive customer queries, order statuses, and FAQs across voice
+       and chat without human intervention.
+  4. 04. Custom Workflow Ops Agent (ENTERPRISE)
+     - Connects directly to Google Sheets, HubSpot, Zoho, GoHighLevel, and custom
+       APIs to execute multi-step business logic.
+
+[SECTION 04: INDUSTRY USE CASES & ROI]
+- Interactive Tab Switcher:
+  - Tab 1: Clinics & Healthcare (0s hold time, automated appointment reminders)
+  - Tab 2: Real Estate & Builders (Instant inquiry callback, site-visit booking)
+  - Tab 3: Agencies & Consultants (After-hours lead capture, calendar qualification)
+  - Tab 4: E-Commerce & Local Services (Order status, COD verification, FAQs)
+
+[SECTION 05: 3-STEP DEPLOYMENT PROCESS]
+- Step 01: Share Your Knowledge & Goals (FAQs, call scripts, business hours, CRM)
+- Step 02: We Build & Train Your Agent (Custom voice, Hindi/English tuning, routing rules)
+- Step 03: Go Live on Your Number (Forward existing number or activate a new line)
+
+[SECTION 06: PRICING & PACKAGES (PUBLIC-FACING — NO INTERNAL COST/PROFIT SHOWN)]
+- Layout: 4-Column Grid for Tiers 01–04 + Full-Width Banner Card below for Tier 05.
+- Note: Clicking any card's CTA opens the Requirement Intake Form with that tier
+  automatically selected.
+
+  TIER 01: 01. Starter | Tag: "Small businesses"
+  - Price: ₹5,999 / month
+  - Setup: One-time setup: ₹3,999
+  - Features:
+    • Up to 100 calls/month
+    • Up to 500 connected minutes
+    • AI receptionist
+    • Hindi and English
+    • Basic FAQ answering
+    • Lead collection
+    • Call summaries
+    • Google Sheets integration
+  - CTA Button: "Select Starter"
+
+  TIER 02: 02. Growth | Tag: "Popular choice" (Highlighted Card)
+  - Price: ₹12,499 / month
+  - Setup: One-time setup: ₹5,999
+  - Features:
+    • Up to 250 calls/month
+    • Up to 1,250 connected minutes
+    • Everything in Starter
+    • Inbound and outbound calling
+    • Appointment booking
+    • Lead qualification
+    • CRM / Google Sheets integration
+    • Automated follow-up workflows
+    • Call analytics
+  - CTA Button: "Select Growth"
+
+  TIER 03: 03. Business | Tag: "For growing companies"
+  - Price: ₹24,999 / month
+  - Setup: One-time setup: ₹6,999
+  - Features:
+    • Up to 500 calls/month
+    • Up to 2,500 connected minutes
+    • Everything in Growth
+    • Advanced lead qualification
+    • Custom knowledge base
+    • Multiple workflows
+    • Appointment reminders
+    • Advanced CRM integration
+    • Detailed monthly reporting
+    • Priority support
+  - CTA Button: "Select Business"
+
+  TIER 04: 04. Enterprise | Tag: "Premium"
+  - Price: ₹47,999 / month
+  - Setup: One-time setup: ₹9,999 onwards
+  - Features:
+    • Up to 1,000 calls/month
+    • Up to 5,000 connected minutes
+    • Everything in Business
+    • Custom agent behaviour
+    • Multiple specialized agents
+    • Advanced integrations
+    • Custom reporting dashboard
+    • Advanced routing and escalation
+    • Dedicated monitoring
+  - CTA Button: "Select Enterprise"
+
+  TIER 05: 05. Custom | Tag: "Multi-Agent OS" (Full-Width Horizontal Card)
+  - Price: Custom Quote (Tailored to Volume & Agent Stack)
+  - Setup: Scoped to Architecture
+  - Features:
+    • 1,000+ calls/month & high-concurrency lines
+    • Everything in Enterprise
+    • Multi-Agent Deployment (Voice + WhatsApp, SMS, Email & Custom Workflow Agents)
+    • Bespoke API, ERP, and webhook integrations
+    • Custom voice cloning & regional language support
+    • Dedicated AI solutions architect & SLA
+  - CTA Button: "Request Custom Build"
+
+[SECTION 07: CLIENT REQUIREMENT & INTAKE FORM (TRIGGERED ON PRICING CLICK)]
+- Trigger: Opens smoothly as a full-height Drawer or Modal whenever a user clicks
+  any package button (or "Deploy Agent" in the header).
+- Form Fields:
+  1. Selected Package Dropdown (Pre-filled from clicked card: Starter / Growth /
+     Business / Enterprise / Custom)
+  2. Full Name * (Text input)
+  3. Business / Company Name * (Text input)
+  4. Work Email * (Email input)
+  5. Phone / WhatsApp Number * (With country code, default +91)
+  6. Website or Instagram/LinkedIn URL (Optional text input)
+  7. Industry / Niche * (Dropdown: Clinic/Healthcare, Real Estate, Agency/B2B,
+     E-Commerce, Education, Other)
+  8. Primary Use Case Checkboxes (Multi-select):
+     [ ] Inbound AI Receptionist
+     [ ] Outbound Lead Follow-Up / Calling
+     [ ] Appointment Booking & Reminders
+     [ ] Customer Support & FAQ Automation
+     [ ] Future Multi-Agent Expansion (WhatsApp / CRM / Workflow Ops)
+  9. Preferred Languages (Checkboxes: English, Hindi, Hinglish, Regional/Other)
+  10. Estimated Monthly Call Volume (Radio: <100, 100–500, 500–1,000, 1,000+)
+  11. Project Brief / Explain What You Want * (Large textarea: "Tell us about your
+      current call flow, CRM/tools you use, and what you want your AI agent to handle.")
+  12. Submit Button: "Submit Deployment Request ->"
+- Post-Submit Confirmation State:
+  - Displays a crisp confirmation card with a unique Request ID (e.g., #REQ-1042),
+    confirms that an AI architect will reach out via WhatsApp/Email within 2–4 hours,
+    and offers a button to book a direct discovery slot if urgent.
+
+[SECTION 08: FAQ & FOOTER]
+- FAQ Accordion:
+  - How realistic does the AI sound in Hindi and English?
+  - Can it transfer complex calls to a human on my team?
+  - How fast can we go live after submitting the intake form?
+  - How do future AI agents (WhatsApp/Support) connect to my account?
+- Footer: Brand identity, quick links, contact email, privacy policy, terms.
+
+4. PRIVATE INTERNAL ADMIN PORTAL ("JUST FOR US" SEPARATE WEBSITE)
+--------------------------------------------------------------------------------
+- Architecture: Hosted on a separate private route or subdomain (e.g.,
+  portal.opticnodeos.com or internal-ops.vercel.app) behind authentication
+  (Supabase Auth / Clerk / JWT Login) so ONLY you and your team can access it.
+- Shared Backend: Both the public website form and your internal portal connect
+  to the same database (e.g., Supabase PostgreSQL or Firebase Firestore) + instant
+  WhatsApp/Telegram/Email webhook notification whenever a form is submitted.
+- Internal Portal Pages & Features:
+  1. Login Screen: Minimal dark login screen (Email + Password / Magic Link).
+  2. Leads & Deployment Pipeline (Kanban + Table View):
+     - Status Columns: [New Request] -> [Discovery Call] -> [Building Agent] ->
+       [Testing] -> [Live Client]
+     - Filter by Package (Starter, Growth, Business, Enterprise, Custom).
+  3. Client Brief Inspector (Click any lead):
+     - Shows all submitted form answers ("Explain what they want", contact info,
+       language needs, call volume).
+     - Internal Margin & Cost Calculator (Private to your team): Automatically
+       displays your internal estimated operating cost and gross profit for their
+       selected tier (e.g., ₹4,510 cost / ₹1,489 profit on Starter; ₹10,295 cost /
+       ₹2,204 profit on Growth; ₹20,066 cost / ₹4,933 profit on Business; ₹39,666
+       cost / ₹8,333 profit on Enterprise) plus space to scope Custom quotes.
+     - One-Click Actions: "Open WhatsApp Chat", "Copy Email", "Assign Team Member",
+       "Add Internal Build Notes".
+================================================================================

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="720" viewBox="0 0 2400 720">
+<defs>
+ <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#F0E9FF"/><stop offset="0.38" stop-color="#B58AFF"/>
+  <stop offset="0.72" stop-color="#8150F5"/><stop offset="1" stop-color="#5427C8"/>
+ </linearGradient>
+ <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+  <feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+ </filter>
+</defs>
+<g transform="translate(120 90)" filter="url(#glow)">
+ <path d="M190 10 C208 -2 232 3 248 19 L366 137 C389 160 389 196 366 219 L248 337 C231 354 205 354 188 337 L70 219 C47 196 47 160 70 137 Z
+ M190 75 L125 140 C104 161 104 195 125 216 L190 281 C207 298 233 298 250 281 L315 216 C336 195 336 161 315 140 L250 75 C233 58 207 58 190 75 Z" fill="url(#g)" fill-rule="evenodd"/>
+ <path d="M190 10 C208 -2 232 3 248 19 L366 137 C389 160 389 196 366 219 L248 337 C231 354 205 354 188 337 L70 219 C47 196 47 160 70 137 Z" fill="none" stroke="#E9DCFF" stroke-opacity=".8" stroke-width="5"/>
+</g>
+<text x="570" y="350" font-family="Inter, Arial, sans-serif" font-size="190" font-weight="700" letter-spacing="2" fill="#FFFFFF">OPTICNODE</text>
+<text x="1900" y="350" font-family="Inter, Arial, sans-serif" font-size="190" font-weight="700" letter-spacing="2" fill="#986BFF">OS</text>
+<text x="580" y="455" font-family="Inter, Arial, sans-serif" font-size="54" letter-spacing="17" fill="#D9D3E8">AI VOICE AGENTS FOR BUSINESS</text>
+</svg>

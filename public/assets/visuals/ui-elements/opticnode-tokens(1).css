@@ -1,0 +1,14 @@
+/* OPTICNODE OS — UI asset tokens */
+:root {
+  --on-ink: #080614;
+  --on-surface: #12101F;
+  --on-card: #1A1728;
+  --on-violet: #8150F5;
+  --on-electric: #986BFF;
+  --on-lavender: #B58AFF;
+  --on-text: #FFFFFF;
+  --on-muted: #D9D3E8;
+  --on-success: #25C58A;
+  --on-border: rgba(181,138,255,.22);
+  --on-glow: 0 0 32px rgba(129,80,245,.24);
+}

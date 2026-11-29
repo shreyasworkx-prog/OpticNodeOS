@@ -1,0 +1,26 @@
+OPTICNODE OS — WEBSITE COPY / METADATA NOTES
+
+Brand: OPTICNODE OS
+Category: Modular AI agent platform
+Core commercial focus: AI Voice Agents
+Primary positioning: Start with voice, scale into a multi-agent operating system.
+
+Hero eyebrow:
+MODULAR AI WORKFORCE • VOICE-FIRST ARCHITECTURE
+
+Hero headline:
+Never Miss a Lead. Deploy Autonomous AI Agents That Answer, Qualify, and Book 24/7.
+
+Hero subheadline (source wording; verify performance claims before publishing):
+Launch human-like AI Voice Agents in Hindi and English with sub-second latency—built on a unified operating system ready to scale into WhatsApp, email, and custom workflow automation.
+
+Navigation:
+Live Demo | Agent Suite | Use Cases | Pricing
+Status label in brief: VOICE_01 ONLINE
+Primary CTA: Deploy Agent
+
+Conversion:
+No direct checkout. Package CTA opens a deployment intake form with selected tier pre-filled.
+
+Important:
+The blueprint includes claims such as sub-800ms latency, 24/7 instant booking and CRM readiness. Publish only if verified for the actual production configuration. Roadmap/coming-soon modules must be labelled accurately.
