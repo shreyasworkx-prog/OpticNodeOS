@@ -27,9 +27,9 @@ npm run preview
 
 ## Important prototype boundaries
 
-1. The intake form currently stores submissions in the browser's `localStorage`. It does **not** transmit them to a database, email, WhatsApp or an admin server.
-2. `/admin` is a visual/functionality preview only. Its preview phrase is not authentication and it is not secure. Do not publish it as an operational admin portal.
-3. Before launch, connect the form to a server-side API/Edge Function and Supabase. Add validation, rate limiting, bot protection, consent language, secure staff authentication, role-based access and tested Row Level Security policies.
+1. The public deployment intake submits to `public.leads` through the Supabase JavaScript client when `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` are configured. It does not read lead records. Row Level Security must allow anonymous inserts only; verify that anonymous users cannot select, update or delete leads.
+2. `/admin` is a visual/functionality preview only. Its preview phrase is not authentication and it is not secure. It still uses browser `localStorage`; do not publish it as an operational admin portal or confuse it with the Employee Portal.
+3. The public form's insert-only request does not provide abuse protection. Before production, review RLS, add appropriate rate limiting and bot protection, complete consent language, and retain authenticated role-based access for staff.
 4. The voice files are prerecorded. Scenario mapping in the supplied voice manifest is provisional. Confirm each recording's actual content before publishing scenario labels.
 5. Only the Real Estate sample has a supplied transcript. Clinic and Agency transcripts are marked pending, so the interface intentionally does not claim synchronized captions for those recordings.
 6. Third-party sound-effect licences were not included in the uploads. Verify commercial permissions and attribution requirements before production use. Sound effects are included in assets but are not auto-played.
@@ -42,8 +42,10 @@ npm run preview
 opticnode-os/
 ├── public/assets/       # Supplied brand, visual, audio and business resources
 ├── src/App.tsx          # Public website and local admin preview
+├── src/lead-submission.ts # Intake-to-leads field mapping
+├── src/supabase.ts      # Supabase insert client
 ├── src/styles.css       # Responsive styling and motion
-├── supabase/schema.sql  # Starter database schema (review before use)
+├── supabase/schema.sql  # Prototype starter only; not the Employee Portal schema
 ├── .env.example
 ├── WEBSITE_BLUEPRINT.txt
 └── README.md
@@ -53,8 +55,9 @@ opticnode-os/
 
 - Run `npm install` and `npm run build` on a machine with npm registry access.
 - Review the page on mobile and desktop, and verify all audio labels against the recordings.
-- Add Supabase project URL and public anon key to local environment only after backend setup; keep service-role secrets server-side.
-- Replace localStorage intake/admin behavior with secure database/API integration.
+- Set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` in local `.env` configuration. For GitHub Pages, add the same names as repository Actions variables; the deploy workflow checks that both are present before building.
+- Confirm the existing `public.leads` RLS policy allows `anon` INSERT only and preserves authenticated Employee Portal access. Do not grant anonymous SELECT, UPDATE or DELETE.
+- `supabase/schema.sql` defines a separate prototype `deployment_requests` table. Do not apply it to the Employee Portal project.
 - Complete legal and contact information and verify commercial asset licences.
 
-No GitHub repository has been created or pushed by this prototype build.
+No push or deployment was performed as part of this integration.
